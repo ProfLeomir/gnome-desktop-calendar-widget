@@ -226,6 +226,7 @@ export default class DesktopCalendarTerminalExtension extends Extension {
             can_focus: true,
         });
         prevBtn.connect('clicked', () => {
+            this._closeEventPopup();
             this._displayMonth = new Date(
                 this._displayMonth.getFullYear(),
                 this._displayMonth.getMonth() - 1,
@@ -242,6 +243,7 @@ export default class DesktopCalendarTerminalExtension extends Extension {
             can_focus: true,
         });
         todayBtn.connect('clicked', () => {
+            this._closeEventPopup();
             this._selectedDate = new Date();
             this._displayMonth = new Date(
                 this._selectedDate.getFullYear(),
@@ -260,6 +262,7 @@ export default class DesktopCalendarTerminalExtension extends Extension {
             can_focus: true,
         });
         nextBtn.connect('clicked', () => {
+            this._closeEventPopup();
             this._displayMonth = new Date(
                 this._displayMonth.getFullYear(),
                 this._displayMonth.getMonth() + 1,
@@ -476,6 +479,7 @@ export default class DesktopCalendarTerminalExtension extends Extension {
                 });
                 btn.set_width(cw);
                 btn.connect('clicked', () => {
+                    this._closeEventPopup();
                     this._selectedDate = cellDate;
                     this._renderCalendar();
                     this._renderEvents();
