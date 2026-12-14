@@ -1,0 +1,215 @@
+.dct-calendar-card {
+    background-color: rgba(18, 20, 28, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 16px;
+    padding: 14px 16px 8px 16px;
+    color: rgba(240, 244, 252, 0.95);
+}
+
+.dct-header {
+    margin-bottom: 10px;
+}
+
+.dct-month-label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.dct-nav-btn {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 4px 9px;
+    margin-left: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.dct-nav-btn:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.dct-weekdays {
+    margin-bottom: 4px;
+}
+
+.dct-weekday-label {
+    font-size: 10px;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+}
+
+.dct-days-row {
+    margin-bottom: 2px;
+}
+
+.dct-day-btn {
+    height: 30px;
+    border-radius: 8px;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.dct-day-btn:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.dct-day-other {
+    color: rgba(255, 255, 255, 0.25);
+}
+
+.dct-day-today {
+    background-color: rgba(53, 132, 228, 0.85);
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.dct-day-selected {
+    border: 1px solid rgba(120, 180, 255, 0.85);
+    background-color: rgba(53, 132, 228, 0.28);
+}
+
+.dct-day-has-event {
+    text-decoration: underline;
+}
+
+.dct-divider {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 10px 0;
+}
+
+.dct-events-header {
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.65);
+    margin-bottom: 6px;
+}
+
+.dct-events-scroll {
+}
+
+.dct-event-row {
+    background-color: rgba(255, 255, 255, 0.06);
+    border-left: 3px solid #3584e4;
+    border-radius: 6px;
+    padding: 6px 8px;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+.dct-event-row:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.dct-event-time {
+    font-size: 10px;
+    font-weight: 700;
+    color: rgba(140, 195, 255, 0.95);
+    margin-bottom: 2px;
+}
+
+.dct-event-summary {
+    font-size: 12px;
+    color: rgba(245, 247, 252, 0.95);
+}
+
+.dct-no-events {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.45);
+    font-style: italic;
+    padding: 6px 2px;
+}
+
+.dct-resize-bar {
+    margin-top: 6px;
+}
+
+.dct-resize-handle {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.35);
+    padding: 2px 6px;
+    border-radius: 6px;
+}
+
+.dct-resize-handle:hover {
+    color: rgba(255, 255, 255, 0.85);
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.dct-popup-card {
+    background-color: rgba(18, 20, 28, 0.86);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 16px;
+    padding: 14px 16px;
+    color: rgba(240, 244, 252, 0.95);
+    width: 320px;
+}
+
+.dct-popup-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.dct-popup-close {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 3px 8px;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.dct-popup-close:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.dct-popup-meta {
+    font-size: 11px;
+    font-weight: 600;
+    color: rgba(140, 195, 255, 0.95);
+    margin-top: 6px;
+    margin-bottom: 8px;
+}
+
+.dct-popup-scroll {
+    max-height: 220px;
+}
+
+.dct-popup-desc {
+    font-size: 12px;
+    color: rgba(235, 240, 248, 0.88);
+    margin-bottom: 8px;
+}
+
+.dct-popup-link {
+    background-color: rgba(53, 132, 228, 0.22);
+    border: 1px solid rgba(120, 180, 255, 0.35);
+    border-radius: 8px;
+    padding: 6px 10px;
+    margin-bottom: 6px;
+    font-size: 11px;
+    color: #99c8ff;
+    text-align: left;
+}
+
+.dct-popup-link:hover {
+    background-color: rgba(53, 132, 228, 0.42);
+    color: #ffffff;
+}
+
+.dct-popup-footer-btn {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 6px 10px;
+    margin-top: 8px;
+    font-size: 11px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.dct-popup-footer-btn:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}

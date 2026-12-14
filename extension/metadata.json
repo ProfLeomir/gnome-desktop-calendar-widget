@@ -1,0 +1,7 @@
+{
+  "uuid": "desktop-calendar-terminal@local",
+  "name": "Desktop Calendar & Terminal Widgets",
+  "description": "Calendário com compromissos do dia e terminal fixo abaixo na área de trabalho.",
+  "shell-version": ["48"],
+  "version": 1
+}
